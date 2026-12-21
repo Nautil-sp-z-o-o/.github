@@ -3,7 +3,7 @@
   <img src="assets/nautil-logo-czarne.svg" alt="" width="280">
 </picture>
 
-# Nautil Sp. z o.o.
+# Nautil sp. z o.o.
 
 **Audyt, doradztwo, szkolenia – wszystko dla dostępności**
 
@@ -76,7 +76,7 @@ porozmawiajmy o dostępności.
 <details>
 <summary>English summary</summary>
 
-## Nautil Sp. z o.o. – accessibility is a quality standard
+## Nautil sp. z o.o. – accessibility is a quality standard
 
 Nautil is a Polish company combining technology, architecture and the lived experience of people
 with disabilities to help organizations implement digital and architectural accessibility in a way
