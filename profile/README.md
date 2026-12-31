@@ -63,7 +63,9 @@ ul. Chrzanowskiego 2, 81-198 Kosakowo
 - E-mail: [biuro@nautil.pl](mailto:biuro@nautil.pl)
 - NIP: 5871738680 &nbsp;|&nbsp; REGON: 524096454 &nbsp;|&nbsp; KRS: 0001010773
 
-Media społecznościowe: [Facebook @nautilpl](https://www.facebook.com/nautilpl) &nbsp;|&nbsp;
+Media społecznościowe: [LinkedIn nautilpl](https://www.linkedin.com/company/nautilpl/) &nbsp;|&nbsp;
+[Facebook @nautilpl](https://www.facebook.com/nautilpl) &nbsp;|&nbsp;
+[Instagram @nautil.pl](https://www.instagram.com/nautil.pl/) &nbsp;|&nbsp;
 [YouTube @NautilPl](https://www.youtube.com/@NautilPl) &nbsp;|&nbsp;
 [TikTok @nautil.pl](https://www.tiktok.com/@nautil.pl)
 
