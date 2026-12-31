@@ -56,7 +56,7 @@ inteligencję i dostępność w turystyce edukacyjnej regionu Południowego Bał
 
 ## Kontakt
 
-Nautil Sp. z o.o.
+Nautil sp. z o.o.
 ul. Chrzanowskiego 2, 81-198 Kosakowo
 
 - Telefon: [+48 530 262 005](tel:+48530262005)
